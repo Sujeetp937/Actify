@@ -1,0 +1,41 @@
+/* ============================================================
+   Accounts page layout
+   ============================================================ */
+.accounts-page {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.page-subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .accounts-page {
+    padding: 14px;
+  }
+  .page-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card {
+    padding: 12px;
+  }
+}
