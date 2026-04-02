@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Actify/static/css/main.b23da6f0.css",
+    "main.js": "/Actify/static/js/main.00b49bf6.js",
+    "index.html": "/Actify/index.html",
+    "main.b23da6f0.css.map": "/Actify/static/css/main.b23da6f0.css.map",
+    "main.00b49bf6.js.map": "/Actify/static/js/main.00b49bf6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b23da6f0.css",
+    "static/js/main.00b49bf6.js"
+  ]
+}
